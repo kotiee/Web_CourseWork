@@ -1,0 +1,292 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo {
+    width: 50px;
+    height: auto;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+#logo_name {
+    font-family: 'BenchNine', sans-serif;
+    font-size: 50px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: 0;
+    margin-bottom: 0; 
+}
+
+
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #555;
+    padding: 10px;
+    text-align: center; 
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    margin: 0 50px;
+    border-radius: 15px;
+    transition: background-color 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+}
+
+nav a:hover {
+    color: #8d1d1d;
+    background-color: #777;
+    text-decoration: none;
+}
+
+
+/* Стили для карусели */
+#imageCarousel {
+    margin-top: 0px;
+    max-width: 100%; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.carousel-inner img {
+    width: 100%;
+}
+
+/* Ваши существующие стили */
+
+#restaurantMenu {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#restaurantMenu_h2{
+    font-size: 45px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;                                  
+}
+
+.description_menu{
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Стили для кнопки в японском стиле */
+.button-menu {
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    background-color: #D32F2F; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    margin: 0 auto;
+    display: block; 
+}
+
+.button-menu:hover {
+    background-color: #EF5350; 
+    color: #fff;
+    transform: scale(1.05); 
+}
+
+#img_rest_menu {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 80%; 
+    height: auto; 
+    display: block; 
+    margin: 0 auto; 
+    margin-bottom: 10px;
+}
+
+
+#notification {
+    display: none;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+
+
+/* Стили для блока бронирования столика */
+
+#reservationForm {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#reservationForm > h2 {
+    font-size: 30px;
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+}
+
+#reservationForm > form {
+    display: grid;
+    gap: 5px;
+    margin: 0 auto;
+    max-width: 400px;
+}
+
+#reservationForm > label {
+    font-family: 'Montserrat', sans-serif;
+    display: block;
+    font-weight: bold;
+    color: #555;
+    text-align: left;
+}
+
+#reservationForm > input, #reservationForm > select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#reservationForm > button {
+    background-color: #5528a7;
+    color: #fff;
+    width: 100%;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+#reservationForm > button:hover {
+    background-color: #784df0;
+}
+
+
+/* Стили для блока с адресами ресторанов */
+#addresses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around; 
+    margin: 20px;
+}
+
+.restaurant-address {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 550px; 
+}
+
+.restaurant-image {
+    width: 100%;
+    height: 350px; 
+    object-fit: cover;
+}
+
+.restaurant-info {
+    padding: 10px;
+    text-align: center;
+}
+
+.restaurant-info h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    margin: 0;
+}
+
+
+/* Стили для блока с контактной информацией */
+#contactInfo {
+    background-color: #ffebeb;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex; 
+    flex-direction: column; 
+}
+
+#contactInfo > h2 {
+    font-size: 30px;
+    margin-right: 50px;
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    text-align: right;
+}
+
+#contactInfo > div {
+    display: flex;
+    flex-direction: column; 
+    margin-left: 20px;
+}
+
+#contactInfo p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: #555;
+    margin: 10px 0; 
+    margin-right: 50px;
+    text-align: right;
+}
+
+
+.contactItem {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    margin: 10px 0;
+}
+
+.contactItem img {
+    width: 40px; 
+    height: auto; 
+    margin-right: 10px;
+}
+
+
+
+
+
+
+
+
